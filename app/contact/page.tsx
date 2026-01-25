@@ -41,7 +41,7 @@ export default function ContactPage() {
                 </a>
 
                 <a
-                  href="https://linkedin.com/in/avikaufman"
+                  href="https://www.linkedin.com/in/avi-kaufman-893434248/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-start gap-4 p-4 rounded-lg border border-border hover:bg-accent transition-colors group"
@@ -49,7 +49,7 @@ export default function ContactPage() {
                   <Linkedin className="w-6 h-6 text-primary mt-0.5" />
                   <div>
                     <h3 className="font-medium group-hover:text-primary transition-colors">LinkedIn</h3>
-                    <p className="text-sm text-muted-foreground">linkedin.com/in/avikaufman</p>
+                    <p className="text-sm text-muted-foreground">linkedin.com/in/avi-kaufman-893434248</p>
                   </div>
                 </a>
 
@@ -70,7 +70,7 @@ export default function ContactPage() {
                   <MapPin className="w-6 h-6 text-primary mt-0.5" />
                   <div>
                     <h3 className="font-medium">Location</h3>
-                    <p className="text-sm text-muted-foreground">University of Iowa</p>
+                    <p className="text-sm text-muted-foreground">Iowa City, Iowa</p>
                   </div>
                 </div>
               </div>

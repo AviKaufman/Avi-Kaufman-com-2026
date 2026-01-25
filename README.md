@@ -1,134 +1,101 @@
-# Avi Kaufman - Personal Portfolio Website
+# Avi Kaufman - Personal Portfolio
 
-A modern, professional portfolio website built with Next.js, TypeScript, and Tailwind CSS.
+A modern, performant portfolio website showcasing research, projects, and professional work at the intersection of quantum computing, physics, mathematics, and software engineering.
 
-## Features
+## About This Project
 
-- **Modern Tech Stack**: Built with Next.js 14, React, TypeScript, and Tailwind CSS
-- **Responsive Design**: Looks beautiful on all devices from mobile to desktop
-- **Dark Mode**: Toggle between light and dark themes
-- **Smooth Animations**: Powered by Framer Motion for professional transitions
-- **Blog System**: Easy-to-manage blog for research articles and technical writing
-- **Projects Showcase**: Featured and gallery views for your work
-- **SEO Optimized**: Proper meta tags and semantic HTML
-- **Fast Performance**: Optimized for speed with Next.js
+This website serves as a digital hub for my academic research, software projects, technical writing, and professional presence. Built with a focus on performance, accessibility, and clean design, it provides a platform to share ideas and connect with others in the scientific and tech communities.
 
-## Getting Started
+## Tech Stack
 
-### Prerequisites
+**Framework & Language**
+- Next.js 16 with App Router
+- TypeScript for type safety
+- React 19 for UI components
 
-- Node.js 18+ installed
-- npm or yarn package manager
+**Styling & UI**
+- Tailwind CSS with custom design system
+- Tailwind Typography for blog content
+- Framer Motion for smooth animations
+- Lucide Icons for consistent iconography
 
-### Installation
+**Blog & Content**
+- Markdown-based blog system with frontmatter
+- LaTeX math rendering via KaTeX
+- Syntax highlighting and GitHub Flavored Markdown
+- Auto-calculated read times based on word count
 
-1. Clone the repository:
-```bash
-git clone <your-repo-url>
-cd Avi-Kaufman-com-2026
-```
-
-2. Install dependencies:
-```bash
-npm install
-```
-
-3. Run the development server:
-```bash
-npm run dev
-```
-
-4. Open [http://localhost:3000](http://localhost:3000) in your browser
+**Features**
+- Dark/light theme with system preference detection
+- Fully responsive design
+- SEO optimized with proper semantic HTML
+- Image optimization with Next.js Image component
 
 ## Project Structure
 
 ```
-.
-├── app/                    # Next.js app directory
-│   ├── about/             # About page
-│   ├── blog/              # Blog listing and posts
-│   ├── contact/           # Contact page
-│   ├── projects/          # Projects showcase
-│   ├── layout.tsx         # Root layout with theme provider
-│   ├── page.tsx           # Home page
-│   └── globals.css        # Global styles
+├── app/                    # Next.js App Router pages
+│   ├── about/             # About page with background and interests
+│   ├── blog/              # Blog system with dynamic routes
+│   ├── contact/           # Contact information
+│   ├── projects/          # Project showcase
+│   └── globals.css        # Global styles and theme variables
 ├── components/            # Reusable React components
-│   ├── Footer.tsx
-│   ├── Navbar.tsx
-│   ├── ProjectCard.tsx
-│   ├── ThemeProvider.tsx
-│   └── ThemeToggle.tsx
-├── public/                # Static assets
-│   ├── images/           # Project images
-│   └── resume/           # Resume PDF
-└── content/              # Blog content (markdown files)
+├── content/               # Markdown blog posts
+│   └── blog/             # Blog post content
+├── lib/                   # Utility functions
+│   └── blog.ts           # Blog post processing
+└── public/                # Static assets
+    ├── images/           # Project images and blog media
+    └── resume/           # Resume PDF
 ```
 
-## Customization
+## Key Features
 
-### Adding Your Information
+**Dynamic Blog System**
+- Markdown files with YAML frontmatter
+- LaTeX math equation support
+- Auto-generated read times
+- Responsive images with captions
+- Optimized for technical and research writing
 
-1. **Personal Info**: Update the content in `app/page.tsx` and `app/about/page.tsx`
-2. **Contact Info**: Update links in `app/contact/page.tsx` and `components/Footer.tsx`
-3. **Projects**: Edit the project arrays in `app/projects/page.tsx`
-4. **Resume**: Place your PDF resume in `public/resume/avi-kaufman-resume.pdf`
+**Project Showcase**
+- Featured projects with images and descriptions
+- Links to live demos and source code
+- Tag-based categorization
 
-### Adding Blog Posts
+**Professional Branding**
+- Consistent design language across all pages
+- Custom color scheme optimized for readability
+- Smooth page transitions and micro-interactions
 
-Blog posts are currently managed in `app/blog/[slug]/page.tsx`. For a production site, you can:
-- Use MDX files in the `content/blog/` directory
-- Integrate with a CMS like Contentful or Sanity
-- Use a markdown processing library like `gray-matter` and `remark`
+## Development
 
-### Styling
+```bash
+# Install dependencies
+npm install
 
-The site uses Tailwind CSS with a custom color scheme defined in `app/globals.css`. To customize:
-- Edit CSS variables in `app/globals.css` for colors
-- Modify `tailwind.config.ts` for theme extensions
-- Use Tailwind classes in components for styling
+# Run development server
+npm run dev
+
+# Build for production
+npm run build
+
+# Start production server
+npm start
+
+# Lint code
+npm run lint
+```
 
 ## Deployment
 
-### Vercel (Recommended)
-
-1. Push your code to GitHub
-2. Import your repository in [Vercel](https://vercel.com)
-3. Vercel will automatically detect Next.js and deploy
-
-### Other Platforms
-
-Build the production site:
-```bash
-npm run build
-```
-
-Start the production server:
-```bash
-npm start
-```
-
-## Adding New Pages
-
-1. Create a new directory in `app/` (e.g., `app/research/`)
-2. Add a `page.tsx` file in that directory
-3. Add the route to the navigation in `components/Navbar.tsx`
-
-## Scripts
-
-- `npm run dev` - Start development server
-- `npm run build` - Build for production
-- `npm start` - Start production server
-- `npm run lint` - Run ESLint
-
-## Technologies Used
-
-- [Next.js 14](https://nextjs.org/) - React framework
-- [TypeScript](https://www.typescriptlang.org/) - Type safety
-- [Tailwind CSS](https://tailwindcss.com/) - Styling
-- [Framer Motion](https://www.framer.com/motion/) - Animations
-- [next-themes](https://github.com/pacocoursey/next-themes) - Dark mode
-- [Lucide Icons](https://lucide.dev/) - Icons
+This site is designed for deployment on Vercel, Netlify, or any platform that supports Next.js. The production build is optimized for performance with automatic code splitting, image optimization, and static generation where possible.
 
 ## License
 
-MIT License - feel free to use this for your own portfolio!
+MIT License
+
+---
+
+*Built with Claude Code, Anthropic's CLI assistant for software development.*

@@ -30,10 +30,12 @@ export function ProjectCard({ project, index, featured = false }: ProjectCardPro
       >
         {project.image && (
           <div className="relative h-48 bg-muted">
-            {/* Placeholder for project image */}
-            <div className="absolute inset-0 flex items-center justify-center text-muted-foreground">
-              Project Image
-            </div>
+            <Image
+              src={project.image}
+              alt={project.title}
+              fill
+              className="object-cover"
+            />
           </div>
         )}
         <div className="p-6">
@@ -58,7 +60,7 @@ export function ProjectCard({ project, index, featured = false }: ProjectCardPro
                 className="inline-flex items-center gap-2 text-sm text-primary hover:underline"
               >
                 <ExternalLink className="w-4 h-4" />
-                Live Demo
+                See More
               </a>
             )}
             {project.githubUrl && (

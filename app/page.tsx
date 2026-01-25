@@ -46,7 +46,7 @@ export default function Home() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.3 }}
             >
-              Triple major in Computer Science, Physics, and Mathematics from the University of Iowa.
+              Bachelors degrees in Computer Science, Physics, and Mathematics from the University of Iowa.
               Passionate about quantum computing and building solutions that bridge theory and practice.
             </motion.p>
 
@@ -88,7 +88,7 @@ export default function Home() {
                 <Github className="w-6 h-6" />
               </a>
               <a
-                href="https://linkedin.com/in/avikaufman"
+                href="https://www.linkedin.com/in/avi-kaufman-893434248/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-muted-foreground hover:text-foreground transition-colors"

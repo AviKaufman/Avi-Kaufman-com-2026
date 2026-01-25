@@ -6,41 +6,39 @@ import { ProjectCard } from '@/components/ProjectCard'
 
 const featuredProjects = [
   {
-    title: 'Project Title 1',
-    description: 'A detailed description of your featured project. This could be a quantum computing simulation, a web application, or any significant work you want to highlight.',
-    tags: ['React', 'TypeScript', 'Next.js'],
-    image: '/images/projects/project1.jpg',
-    demoUrl: 'https://example.com',
-    githubUrl: 'https://github.com/avikaufman/project1',
+    title: 'QCOM',
+    description: 'Quantum Computation (QCOM) is a Python package originally developed as part of Avi Kaufman’s 2025 honors thesis, and now maintained as an ongoing project for quantum systems research. QCOM offers a lightweight, extensible toolkit for building model Hamiltonians, evolving states, and analyzing classical/quantum information measures from simulated or experimental bitstring data.',
+    tags: ['Quantum Computing', 'Python'],
+    image: '/images/projects/qcom_logo.png',
+    githubUrl: 'https://github.com/avikaufman/qcom',
   },
   {
-    title: 'Project Title 2',
-    description: 'Another featured project showcasing your skills and expertise. This demonstrates your ability to work with different technologies and solve complex problems.',
-    tags: ['Python', 'Quantum Computing', 'Research'],
-    image: '/images/projects/project2.jpg',
-    demoUrl: 'https://example.com',
-    githubUrl: 'https://github.com/avikaufman/project2',
+    title: 'Entanglement estimates in Rydberg systems',
+    description: 'My first peer reviewed publication which proposes a novel method for estimating entanglement in Rydberg systems. Published in Physical Review A (PRA) in September 2025.',
+    tags: ['Quantum Computing', 'Paper', 'PRA'],
+    image: '/images/projects/paper_snap.png',
+    demoUrl: 'https://journals.aps.org/pra/abstract/10.1103/lbv3-2z7r',
   },
 ]
 
 const otherProjects = [
   {
-    title: 'Smaller Project 1',
-    description: 'A brief description of a smaller project or contribution.',
-    tags: ['JavaScript', 'Node.js'],
-    githubUrl: 'https://github.com/avikaufman/project3',
+    title: 'Avi-Kaufman.com',
+    description: 'The code for the website you are currently visiting!',
+    tags: ['JavaScript', 'React', 'Next.js'],
+    githubUrl: 'https://github.com/AviKaufman/Avi-Kaufman-com-2026',
   },
   {
-    title: 'Smaller Project 2',
-    description: 'Another smaller project demonstrating various skills.',
-    tags: ['Python', 'Data Science'],
-    githubUrl: 'https://github.com/avikaufman/project4',
+    title: 'Minesweeper Tutor',
+    description: 'A hobby of mine is to play minesweeper, and I created this tool to help teach others how to play the game optimally.',
+    tags: ['Python', 'Minesweeper', 'React'],
+    githubUrl: 'https://github.com/AviKaufman/Minesweeper-Website',
   },
   {
-    title: 'Smaller Project 3',
-    description: 'A quick project or experiment you worked on.',
-    tags: ['TypeScript', 'API'],
-    githubUrl: 'https://github.com/avikaufman/project5',
+    title: '2048',
+    description: 'The first serious project I completed, a classic 2048 game implemented in Python with a Tkinter GUI and basic AI algorithms that will play for you.',
+    tags: ['Python', 'Tkinter', 'AI'],
+    githubUrl: 'https://github.com/AviKaufman/2048-Game',
   },
 ]
 
