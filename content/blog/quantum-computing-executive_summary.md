@@ -5,7 +5,28 @@ tags: ["Quantum Computing", "Summary"]
 excerpt: "A beginner-friendly introduction to the principles and potential of quantum computing."
 ---
 
-# Why do we care?
+> **Quick take:** Quantum computing matters because it expands what problems are feasible, not just how fast we solve them.
+>
+> **In this summary**
+> - Why raw computation powers modern life
+> - Where classical computing hits hard limits (P vs NP)
+> - What makes qubits different
+> - Why quantum hardware is so hard to build
+
+**Contents**
+- [Why We Care](#why-we-care)
+- [Classical Computing in One Idea](#classical-computing-in-one-idea)
+- [Where Classical Hits Limits](#where-classical-hits-limits)
+- [Classical Bits Versus Quantum Bits](#classical-bits-versus-quantum-bits)
+- [So Why Is This So Hard to Build?](#so-why-is-this-so-hard-to-build)
+- [Where We Are Today](#where-we-are-today)
+- [Key takeaways](#key-takeaways)
+
+---
+
+# Why We Care
+
+*A simple question with a surprisingly deep answer.*
 
 Take a moment and ask yourself a few simple questions:
 
@@ -30,7 +51,10 @@ Without that computational power:
 
 In short, much of modern life quietly depends on raw computational horsepower.
 
-### Now here is the key idea
+### The key idea
+
+> Every major leap in computing power unlocks entirely new categories of technology.  
+> Quantum computing sits on the edge of that same kind of transition.
 
 Every major leap in computing power has unlocked entirely new categories of technology. Not just faster versions of old tools, but things people did not even know to ask for. Before classical computers, no one imagined search engines, real time translation, or machine learning. Those ideas only became possible after the hardware existed.
 
@@ -43,6 +67,10 @@ And just like someone in the 1950s could not have predicted smartphones, we like
 That is why we care.
 
 Not because quantum computers are simply faster, but because they may allow us to ask questions, solve problems, and build technologies that are currently beyond the limits of classical computation.
+
+> **Takeaway:** Quantum computing is about *new capability*, not just raw speed.
+
+---
 
 ## Classical computing in one idea
 
@@ -59,6 +87,8 @@ That is it. No hidden complexity. No extra options.
 At first glance, this seems incredibly limiting. How could *anything* interesting come from just two values?
 
 The answer is that **combinations of bits scale extremely fast**.
+
+> **Rule of thumb:** each additional bit doubles the number of representable values.
 
 ### From bits to numbers
 
@@ -234,7 +264,11 @@ That is a fundamental limit of how classical computation works.
 
 And that is exactly the gap quantum computing is designed to explore.
 
-### Why this works so well
+---
+
+## Where Classical Hits Limits
+
+### Why classical scales
 
 The real power of classical computing is not that the rules are clever.
 
@@ -275,6 +309,9 @@ Let me show you what I mean.
 Suppose I ask you to list every possible ordering of the four aces in a deck of cards.
 
 That sounds easy. There are only four cards.
+
+> **Example: factorial explosion**  
+> Even for 4 items, the number of arrangements grows quickly.
 
 Here is the full list:
 
@@ -351,6 +388,8 @@ Checking a solution can be easy, even when finding the solution is extremely dif
 
 This difference is at the heart of the P versus NP problem.
 
+> **Key distinction:** verifying a solution can be easy even when finding it is hard.
+
 ### What P and NP actually mean
 
 Computer scientists have names for these categories:
@@ -402,6 +441,14 @@ In quantum computing, we introduce a new class:
 
 These are not the same sets.
 
+### Quick glossary
+
+| Term | Meaning (informal) |
+|------|-------------------|
+| **P** | Problems that can be solved efficiently on a classical computer |
+| **NP** | Problems whose solutions can be verified efficiently on a classical computer |
+| **BQP** | Problems that can be solved efficiently on a quantum computer |
+
 Some problems that appear hard for classical computers are believed to fall into **BQP**, meaning they are efficiently solvable on a quantum computer even though no efficient classical algorithm is known.
 
 The most famous example is **integer factorization**.
@@ -452,6 +499,8 @@ Not because it makes everything fast.
 
 But because it changes *which problems are fast at all*.
 
+---
+
 ## Classical bits versus quantum bits
 
 Up to this point, everything we have discussed has relied on a single assumption: a bit is either a 0 or a 1.
@@ -499,18 +548,17 @@ $$
 This means the qubit is not “partially 0 and partially 1” in a vague sense.  
 It exists in a precise mathematical combination of both.
 
-**Important note:**
-
-You may be inclined to think that a qubit is actually always in either the $|0\rangle$ or $|1\rangle$ state, and that we simply do not know which one until we measure it. This intuition is **incorrect**.
-
-Before measurement, the qubit is *not* in the $|0\rangle$ or $|1\rangle$ state.
-
-There is no hidden information we are missing. No additional knowledge we could obtain that would allow us to predict the outcome with certainty.
-
-The only meaningful statement we can make is probabilistic:
-
-The qubit will be measured as $|0\rangle$ with probability $|\alpha|^2$,  
-and as $|1\rangle$ with probability $|\beta|^2$.
+> **Important note**  
+> You may be inclined to think that a qubit is actually always in either the $|0\rangle$ or $|1\rangle$ state, and that we simply do not know which one until we measure it. This intuition is **incorrect**.
+>
+> Before measurement, the qubit is *not* in the $|0\rangle$ or $|1\rangle$ state.
+>
+> There is no hidden information we are missing. No additional knowledge we could obtain that would allow us to predict the outcome with certainty.
+>
+> The only meaningful statement we can make is probabilistic:
+>
+> The qubit will be measured as $|0\rangle$ with probability $|\alpha|^2$,  
+> and as $|1\rangle$ with probability $|\beta|^2$.
 
 Nothing more. Nothing less.
 
@@ -552,11 +600,8 @@ It comes from what happens **before** measurement.
 
 While a classical bit can only be in one state at a time, a qubit can evolve through an entire space of possibilities. When multiple qubits become entangled, the number of possible configurations grows exponentially.
 
-This does not mean a quantum computer “tries all answers at once.”
-
-That is a common misconception.
-
-What it *does* mean is that quantum systems can manipulate probability amplitudes in ways that have no classical analog. Through interference, some possibilities are amplified while others cancel out.
+> **Common misconception:** “A quantum computer tries all answers at once.”  
+> **Reality:** Quantum systems manipulate probability amplitudes. Through interference, some possibilities are amplified while others cancel out.
 
 This is where quantum speedups come from.
 
@@ -573,11 +618,23 @@ The Bloch sphere captures this idea visually.
 
 And this continuous structure is where much of quantum computing's potential power originates.
 
+> **Mental model:** classical bit = coin on the table; qubit = spinning coin.
+
+---
+
 ## So why is this so hard to build?
 
 If quantum computing offers such revolutionary potential, why are we not all using quantum laptops?
 
 The answer comes down to a single brutal fact: quantum states are extraordinarily fragile.
+
+**Why it's hard, in brief**
+- Decoherence
+- Temperature
+- Errors
+- Connectivity
+- Scaling
+- Algorithms
 
 ### The problem of decoherence
 
@@ -643,6 +700,8 @@ Quantum algorithms are not like classical algorithms. They require a completely 
 
 Shor's algorithm (for factoring) and Grover's algorithm (for search) are famous because they are among the few examples where we know quantum computers have a clear advantage. But there are entire categories of problems where it is still an open question whether quantum computing helps at all.
 
+---
+
 ## Where we are today
 
 Despite all these challenges, progress is accelerating.
@@ -662,3 +721,11 @@ The physics works. The math works. The algorithms exist.
 The challenge is building machines that can actually run them reliably.
 
 And that is a problem we are still working to solve.
+
+---
+
+## Key takeaways
+
+- Classical computers are astonishingly powerful, but some problem spaces explode too fast to brute force.
+- Quantum computers change the computational model, making certain previously intractable problems feasible.
+- The physics is real, but engineering stable, scalable quantum hardware is extraordinarily difficult.

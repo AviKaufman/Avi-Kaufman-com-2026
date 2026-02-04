@@ -57,7 +57,7 @@ export default function Home() {
               transition={{ duration: 0.5, delay: 0.4 }}
             >
               <Link
-                href="/projects"
+                href="/my-work"
                 className="inline-flex items-center gap-2 px-8 py-3 bg-primary text-primary-foreground rounded-lg hover:bg-primary/90 transition-colors font-medium"
               >
                 View My Work
