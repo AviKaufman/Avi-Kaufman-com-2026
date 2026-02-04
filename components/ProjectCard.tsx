@@ -7,6 +7,7 @@ import Image from 'next/image'
 interface Project {
   title: string
   description: string
+  date?: string | null
   tags: string[]
   image?: string
   demoUrl?: string
@@ -20,6 +21,14 @@ interface ProjectCardProps {
 }
 
 export function ProjectCard({ project, index, featured = false }: ProjectCardProps) {
+  const formatDate = (value?: string | null) => {
+    if (!value) return 'Date TBD'
+    return new Intl.DateTimeFormat('en-US', {
+      month: 'short',
+      year: 'numeric',
+    }).format(new Date(value))
+  }
+
   if (featured) {
     return (
       <motion.div
@@ -40,6 +49,9 @@ export function ProjectCard({ project, index, featured = false }: ProjectCardPro
         )}
         <div className="p-6">
           <h3 className="text-xl font-semibold mb-2">{project.title}</h3>
+          <p className="text-xs uppercase tracking-wide text-muted-foreground mb-3">
+            {formatDate(project.date)}
+          </p>
           <p className="text-muted-foreground mb-4">{project.description}</p>
           <div className="flex flex-wrap gap-2 mb-4">
             {project.tags.map((tag) => (
@@ -89,6 +101,9 @@ export function ProjectCard({ project, index, featured = false }: ProjectCardPro
       className="bg-card border border-border rounded-lg p-6 hover:shadow-lg transition-shadow"
     >
       <h3 className="text-lg font-semibold mb-2">{project.title}</h3>
+      <p className="text-xs uppercase tracking-wide text-muted-foreground mb-3">
+        {formatDate(project.date)}
+      </p>
       <p className="text-sm text-muted-foreground mb-4">{project.description}</p>
       <div className="flex flex-wrap gap-2 mb-4">
         {project.tags.map((tag) => (
