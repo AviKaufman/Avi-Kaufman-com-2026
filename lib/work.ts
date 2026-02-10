@@ -92,6 +92,15 @@ export const games: Game[] = [
 
 export const projects: Project[] = [
   {
+    title: 'Quantum Playground',
+    description:
+      'An interactive quantum circuit sandbox with a statevector simulator, seeded measurement sampling, and shareable permalinks.',
+    date: '2026-02-09',
+    tags: ['Quantum Computing', 'TypeScript', 'Simulation', 'Next.js'],
+    demoUrl: 'https://quantum-playground.avi-kaufman.com',
+    githubUrl: 'https://github.com/AviKaufman/quantum-playground',
+  },
+  {
     title: 'QCOM',
     description:
       'Quantum Computation (QCOM) is a Python package originally developed as part of Avi Kaufman\'s 2025 honors thesis and maintained as an ongoing project for quantum systems research.',
