@@ -115,17 +115,30 @@ export function ProjectCard({ project, index, featured = false }: ProjectCardPro
           </span>
         ))}
       </div>
-      {project.githubUrl && (
-        <a
-          href={project.githubUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 text-sm text-primary hover:underline"
-        >
-          <Github className="w-4 h-4" />
-          View Code
-        </a>
-      )}
+      <div className="flex flex-wrap gap-4">
+        {project.demoUrl && (
+          <a
+            href={project.demoUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 text-sm text-primary hover:underline"
+          >
+            <ExternalLink className="w-4 h-4" />
+            Live Demo
+          </a>
+        )}
+        {project.githubUrl && (
+          <a
+            href={project.githubUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 text-sm text-primary hover:underline"
+          >
+            <Github className="w-4 h-4" />
+            View Code
+          </a>
+        )}
+      </div>
     </motion.div>
   )
 }
